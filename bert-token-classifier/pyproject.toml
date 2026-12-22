@@ -8,6 +8,7 @@ dependencies = [
     "accelerate>=1.16.0",
     "datasets>=5.2.0",
     "evaluate>=0.4.6",
+    "mlflow>=3.19.0",
     "scikit-learn>=1.9.1",
     "seqeval>=1.2.2",
     "spacy>=3.8.18",
